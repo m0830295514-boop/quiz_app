@@ -1,0 +1,13 @@
+import 'package:flutter/material.dart';
+import 'package:quiz_app/start_screen.dart';
+ 
+void main() {
+  runApp(
+    MaterialApp(
+      home: Scaffold(
+        backgroundColor: const Color.fromARGB(218, 74, 2, 141),
+        body: const StartScreen(),
+      ),
+    ),
+  );
+}
